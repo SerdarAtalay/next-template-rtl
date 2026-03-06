@@ -3,7 +3,7 @@ import { Geist, Geist_Mono, Noto_Sans_Arabic, Noto_Sans_Hebrew } from "next/font
 import "./globals.css";
 
 import { ThemeProvider } from "@/components/theme-provider";
-import { DirectionProvider } from "@/components/ui/direction";
+import { DirectionProvider } from "@/components/direction-provider";
 
 const notoSansArabic = Noto_Sans_Arabic({
   subsets: ['latin'],
@@ -36,11 +36,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ar" className={`${geistSans.variable} ${geistMono.variable} ${notoSansArabic.variable} ${notoSansHebrew.variable} antialiased`} suppressHydrationWarning dir="rtl">
-      <body
-
-      >
-        <DirectionProvider direction="rtl">
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${notoSansArabic.variable} ${notoSansHebrew.variable} antialiased`} suppressHydrationWarning dir="ltr">
+      <body>
+        <DirectionProvider defaultDirection="ltr">
           <ThemeProvider
             attribute="class"
             defaultTheme="system"

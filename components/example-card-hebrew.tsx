@@ -37,35 +37,35 @@ export function ExampleCardHebrew() {
         className="relative z-20 aspect-video w-full object-cover brightness-60 grayscale"
       />
       <CardHeader>
-        <CardTitle>Observability Plus מחליף את Monitoring</CardTitle>
+        <CardTitle>Observability Plus Replaces Monitoring</CardTitle>
         <CardDescription>
-          עבור לדרך המשופרת לחקור את הנתונים שלך, עם שפה טבעית. Monitoring לא יהיה זמין עוד בתוכנית Pro בנובמבר 2025
+          Switch to the enhanced way to explore your data, with natural language. Monitoring will no longer be available on the Pro plan in November 2025.
         </CardDescription>
       </CardHeader>
       <CardFooter>
         <AlertDialog>
           <AlertDialogTrigger render={<Button />}>
             <HugeiconsIcon icon={PlusSignIcon} strokeWidth={2} data-icon="inline-start" />
-            הצג דיאלוג
+            Show Dialog
           </AlertDialogTrigger>
-          <AlertDialogContent size="sm" dir="rtl">
+          <AlertDialogContent size="sm">
             <AlertDialogHeader>
               <AlertDialogMedia>
                 <HugeiconsIcon icon={BluetoothIcon} strokeWidth={2} />
               </AlertDialogMedia>
-              <AlertDialogTitle>לאפשר להתקן להתחבר?</AlertDialogTitle>
+              <AlertDialogTitle>Allow device to connect?</AlertDialogTitle>
               <AlertDialogDescription>
-                האם אתה רוצה לאפשר להתקן USB להתחבר למכשיר זה?
+                Do you want to allow this USB device to connect to your device?
               </AlertDialogDescription>
             </AlertDialogHeader>
             <AlertDialogFooter>
-              <AlertDialogCancel>אל תאפשר</AlertDialogCancel>
-              <AlertDialogAction>אפשר</AlertDialogAction>
+              <AlertDialogCancel>Deny</AlertDialogCancel>
+              <AlertDialogAction>Allow</AlertDialogAction>
             </AlertDialogFooter>
           </AlertDialogContent>
         </AlertDialog>
         <Badge variant="secondary" className="ms-auto">
-          אזהרה
+          Warning
         </Badge>
       </CardFooter>
     </Card>
