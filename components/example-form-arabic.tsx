@@ -21,11 +21,11 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 
 const countries = [
-  { value: "saudi", label: "السعودية" },
-  { value: "uae", label: "الإمارات العربية المتحدة" },
-  { value: "egypt", label: "مصر" },
-  { value: "jordan", label: "الأردن" },
-  { value: "lebanon", label: "لبنان" },
+  { value: "usa", label: "United States" },
+  { value: "uk", label: "United Kingdom" },
+  { value: "germany", label: "Germany" },
+  { value: "france", label: "France" },
+  { value: "japan", label: "Japan" },
 ] as const
 
 export function ExampleFormArabic() {
@@ -33,32 +33,32 @@ export function ExampleFormArabic() {
 
     <Card className="w-full max-w-md">
       <CardHeader>
-        <CardTitle>معلومات المستخدم</CardTitle>
-        <CardDescription>يرجى ملء التفاصيل أدناه</CardDescription>
+        <CardTitle>User Information</CardTitle>
+        <CardDescription>Please fill in the details below</CardDescription>
       </CardHeader>
       <CardContent>
         <form>
           <FieldGroup>
             <Field>
-              <FieldLabel htmlFor="arabic-form-name">الاسم</FieldLabel>
+              <FieldLabel htmlFor="form-name">Name</FieldLabel>
               <Input
-                id="arabic-form-name"
-                placeholder="أدخل اسمك"
+                id="form-name"
+                placeholder="Enter your name"
                 required
               />
             </Field>
             <Field>
-              <FieldLabel htmlFor="arabic-form-country">
-                البلد
+              <FieldLabel htmlFor="form-country">
+                Country
               </FieldLabel>
               <Combobox items={countries}>
                 <ComboboxInput
-                  id="arabic-form-country"
-                  placeholder="اختر بلدًا"
+                  id="form-country"
+                  placeholder="Select a country"
                   required
                 />
-                <ComboboxContent align="start" alignOffset={0} sideOffset={8} data-lang="ar" dir="rtl">
-                  <ComboboxEmpty>لم يتم العثور على بلدان.</ComboboxEmpty>
+                <ComboboxContent align="start" alignOffset={0} sideOffset={8}>
+                  <ComboboxEmpty>No countries found.</ComboboxEmpty>
                   <ComboboxList>
                     {(item) => (
                       <ComboboxItem key={item.value} value={item}>
@@ -70,17 +70,17 @@ export function ExampleFormArabic() {
               </Combobox>
             </Field>
             <Field>
-              <FieldLabel htmlFor="arabic-form-comments">تعليقات</FieldLabel>
+              <FieldLabel htmlFor="form-comments">Comments</FieldLabel>
               <Textarea
-                id="arabic-form-comments"
-                placeholder="أضف أي تعليقات إضافية"
+                id="form-comments"
+                placeholder="Add any additional comments"
                 className="resize-none"
               />
             </Field>
             <Field orientation="horizontal">
-              <Button type="submit">إرسال</Button>
+              <Button type="submit">Submit</Button>
               <Button variant="outline" type="button">
-                إلغاء
+                Cancel
               </Button>
             </Field>
           </FieldGroup>
